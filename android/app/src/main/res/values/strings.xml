@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Style Vault </string>
+    <string name="title_activity_main">Style Vault</string>
+    <string name="package_name">app.lovable.bcd08322c2f14a1f96dd52f8415db6c4</string>
+    <string name="custom_url_scheme">app.lovable.bcd08322c2f14a1f96dd52f8415db6c4</string>
+</resources>

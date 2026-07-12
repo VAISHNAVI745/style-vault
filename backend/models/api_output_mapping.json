@@ -1,0 +1,114 @@
+{
+    "0": {
+        "category": "accessories",
+        "subcategory": "bag"
+    },
+    "1": {
+        "category": "accessories",
+        "subcategory": "belt"
+    },
+    "2": {
+        "category": "clothes",
+        "subcategory": "cardigan"
+    },
+    "3": {
+        "category": "clothes",
+        "subcategory": "coat"
+    },
+    "4": {
+        "category": "clothes",
+        "subcategory": "dress"
+    },
+    "5": {
+        "category": "footwear",
+        "subcategory": "flats"
+    },
+    "6": {
+        "category": "accessories",
+        "subcategory": "glove"
+    },
+    "7": {
+        "category": "accessories",
+        "subcategory": "hat"
+    },
+    "8": {
+        "category": "footwear",
+        "subcategory": "heels"
+    },
+    "9": {
+        "category": "clothes",
+        "subcategory": "jacket"
+    },
+    "10": {
+        "category": "clothes",
+        "subcategory": "jumpsuit"
+    },
+    "11": {
+        "category": "footwear",
+        "subcategory": "oxfords"
+    },
+    "12": {
+        "category": "clothes",
+        "subcategory": "pants"
+    },
+    "13": {
+        "category": "accessories",
+        "subcategory": "pendants"
+    },
+    "14": {
+        "category": "footwear",
+        "subcategory": "sandals"
+    },
+    "15": {
+        "category": "accessories",
+        "subcategory": "scarf"
+    },
+    "16": {
+        "category": "clothes",
+        "subcategory": "shirt"
+    },
+    "17": {
+        "category": "clothes",
+        "subcategory": "shorts"
+    },
+    "18": {
+        "category": "clothes",
+        "subcategory": "skirt"
+    },
+    "19": {
+        "category": "footwear",
+        "subcategory": "slippers"
+    },
+    "20": {
+        "category": "footwear",
+        "subcategory": "sneakers"
+    },
+    "21": {
+        "category": "accessories",
+        "subcategory": "socks"
+    },
+    "22": {
+        "category": "accessories",
+        "subcategory": "stockings"
+    },
+    "23": {
+        "category": "accessories",
+        "subcategory": "sunglasses"
+    },
+    "24": {
+        "category": "clothes",
+        "subcategory": "sweater"
+    },
+    "25": {
+        "category": "accessories",
+        "subcategory": "tie"
+    },
+    "26": {
+        "category": "clothes",
+        "subcategory": "top"
+    },
+    "27": {
+        "category": "clothes",
+        "subcategory": "vest"
+    }
+}
